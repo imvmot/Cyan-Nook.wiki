@@ -1,0 +1,8 @@
+* [home](https://github.com/imvmot/Cyan-Nook/wiki)
+* [クイックスタート](https://github.com/imvmot/Cyan-Nook/wiki/%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88)
+* [UI](https://github.com/imvmot/Cyan-Nook/wiki/UI)
+* [アバター設定パネル](https://github.com/imvmot/Cyan-Nook/wiki/%E3%82%A2%E3%83%90%E3%82%BF%E3%83%BC%E8%A8%AD%E5%AE%9A%E3%83%91%E3%83%8D%E3%83%AB)
+* [LLM設定パネル](https://github.com/imvmot/Cyan-Nook/wiki/LLM%E8%A8%AD%E5%AE%9A%E3%83%91%E3%83%8D%E3%83%AB)
+  * [AIプロバイダー設定](https://github.com/imvmot/Cyan-Nook/wiki/AI%E3%83%97%E3%83%AD%E3%83%90%E3%82%A4%E3%83%80%E3%83%BC%E8%A8%AD%E5%AE%9A)
+* [音声設定パネル](https://github.com/imvmot/Cyan-Nook/wiki/%E9%9F%B3%E5%A3%B0%E8%A8%AD%E5%AE%9A%E3%83%91%E3%83%8D%E3%83%AB)
+* [デバッグ設定パネル](https://github.com/imvmot/Cyan-Nook/wiki/%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E8%A8%AD%E5%AE%9A%E3%83%91%E3%83%8D%E3%83%AB)
