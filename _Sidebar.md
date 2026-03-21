@@ -7,3 +7,4 @@
   * [Cron-Scheduler](https://github.com/imvmot/Cyan-Nook/wiki/Cron-Scheduler)
 * [音声設定パネル](https://github.com/imvmot/Cyan-Nook/wiki/%E9%9F%B3%E5%A3%B0%E8%A8%AD%E5%AE%9A%E3%83%91%E3%83%8D%E3%83%AB)
 * [デバッグ設定パネル](https://github.com/imvmot/Cyan-Nook/wiki/%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E8%A8%AD%E5%AE%9A%E3%83%91%E3%83%8D%E3%83%AB)
+* [LLMレスポンス JSON Schema](https://github.com/imvmot/Cyan-Nook/wiki/LLM%E3%83%AC%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B9-JSON-Schema)
