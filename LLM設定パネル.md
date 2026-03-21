@@ -7,7 +7,7 @@
 
 パラメータ | 説明
 -- | --
-API Type | 使用するAIサービスの選択。Ollama / LM Studio / OpenAI / Claude / Gemini / Dify / WebLLM に対応。詳細はAIプロバイダー設定を参照
+API Type | 使用するAIサービスの選択。Ollama / LM Studio / OpenAI / Claude / Gemini / Dify / WebLLM に対応。詳細は[AIプロバイダー設定](https://github.com/imvmot/Cyan-Nook/wiki/AI%E3%83%97%E3%83%AD%E3%83%90%E3%82%A4%E3%83%80%E3%83%BC%E8%A8%AD%E5%AE%9A)を参照
 Endpoint | APIのエンドポイントURL（例: http://localhost:11434/api）
 API Key | APIキー（Dify / OpenAI / Claude / Gemini で使用）
 Model Name | 使用するモデル名（例: qwen3:4b, gemini-2.5-flash-lite）
