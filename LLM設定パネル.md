@@ -2,6 +2,8 @@
 
 <img width="214" height="306" alt="LLM設定" src="https://github.com/user-attachments/assets/c93da606-aa05-45c9-be54-63f21222edcc" />
 
+***
+
 
 ## API Config
 
@@ -42,6 +44,8 @@ WebCam | ON: PCのWebカメラ映像を室内モニターに表示する
 Screen Capture | ON: 画面キャプチャ映像を室内モニターに表示する
 
 
+***
+
 ## IdleChat（自律発話）
 
 パラメータ | 説明
@@ -50,16 +54,20 @@ IdleChat | ON: キャラクターがアイドル状態のとき自動的にLLM�
 Cooldown | 自律リクエストの最小間隔（秒）
 Message | 自律リクエスト時にLLMに送信するメッセージ
 
+***
+
 
 ## Cron Scheduler
 
-StreamingAssets/cron　フォルダ内のjsonを使用する。詳細はCron Schedulerを参照。
+StreamingAssets/cron　フォルダ内のjsonを使用する。詳細は[Cron Scheduler](https://github.com/imvmot/Cyan-Nook/wiki/Cron-Scheduler)を参照。
 
 パラメータ | 説明
 -- | --
 Cron Scheduler | ON: Cronジョブによる定期LLMリクエストを有効化
 Reload | Cronジョブ設定の再読み込みボタン
 Auto Reload Interval | Cronジョブの自動リロード間隔（分）。0で無効
+
+***
 
 ## Sleep Chat
 
@@ -74,6 +82,8 @@ Dream Interval | 睡眠中に夢メッセージを表示する間隔（分）
 Dream Prompt | 睡眠中にLLMへ送信する夢メッセージのプロンプト
 Wake Up Message | 起床時にLLMへ送信するシステムメッセージ
 
+***
+
 ## Outing Message
 
 外出ステートに入った瞬間＋外出ステート中の定期リクエスト
@@ -83,6 +93,8 @@ Wake Up Message | 起床時にLLMへ送信するシステムメッセージ
 Outing Interval | 外出中にメッセージを表示する間隔（分）
 Outing Prompt | 外出中にLLMへ送信するプロンプト
 Entry Prompt | 入室時にLLMへ送信するプロンプト
+
+***
 
 
 ## Buttons
