@@ -1,4 +1,3 @@
-# UI
 <img width="400" height="500" alt="cyan-nook_mainimage" src="https://github.com/user-attachments/assets/522cd3d0-d482-4b11-8446-c72f2c358b08" />
 
 ## A:チャットパネル
