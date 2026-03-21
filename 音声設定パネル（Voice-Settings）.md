@@ -19,7 +19,7 @@ TTS Engine | 読み上げエンジンの選択: Web Speech API または VOIC
 Voice | - | 使用するボイスの選択（ブラウザが提供するボイス一覧から選択）
 Rate | 0.5〜3.0 | 話速。1.0が標準
 Pitch | 0.0〜2.0 | 音声のピッチ。1.0が標準
-Test | - | 選択中のボイスでテスト再生
+Voice Test | - | 選択中のボイスでテスト再生
 
 ## VOICEVOX 設定
 
@@ -33,8 +33,7 @@ Speaker | - | VOICEVOXのキャラクター・スタイルを選択するドロ�
 Speed | 0.5〜2.0 | 話速。1.0が標準
 Pitch | -0.15〜0.15 | 音高。0.0が標準
 Intonation | 0.0〜2.0 | 抑揚の強さ。1.0が標準
-Test Text | - | テスト再生用のテキスト入力欄
-Test Play | - | 入力テキストでVOICEVOX音声をテスト再生
+Voice Test | - | 入力テキストでVOICEVOX音声をテスト再生
 
 `クレジット表記について: VOICEVOXの音声を使用した動画・配信等を公開する場合、各キャラクターの利用規約に従ったクレジット表記が必要です。詳しくは [VOICEVOX公式サイト](https://voicevox.hiroshiba.jp/) をご確認ください。`
 
