@@ -1,5 +1,3 @@
-# LLM設定パネル（LLM Settings）
-
 <img width="214" height="306" alt="LLM設定" src="https://github.com/user-attachments/assets/c93da606-aa05-45c9-be54-63f21222edcc" />
 
 ***
