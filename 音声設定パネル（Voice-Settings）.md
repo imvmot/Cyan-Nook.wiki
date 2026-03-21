@@ -5,7 +5,7 @@
 
 パラメータ | 説明
 -- | --
-TTS Enabled | 音声読み上げ機能のON/OFF
+TTS Use | 音声読み上げ機能のON/OFF
 TTS Engine | 読み上げエンジンの選択: Web Speech API または VOICEVOX
 
 
