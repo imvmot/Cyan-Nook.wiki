@@ -27,22 +27,23 @@ Claude/OpenAIのリクエストURLを `http://<同一オリジン>/proxy/<URLエ
 正規化前の生URLから `/proxy/` 以降を切り出すのが安全です。
 
 ### 転送するリクエストヘッダー（ホワイトリスト）
-
-`Content-Type
+```
+Content-Type
 Authorization
 x-api-key
 anthropic-version
-x-goog-api-key`
+x-goog-api-key
+```
 
 それ以外のブラウザ送信ヘッダー（Origin, Referer, Cookie等）は転送不要です。
 
 ### レスポンスに付与するCORSヘッダー
-
-`Access-Control-Allow-Origin: *
+```
+Access-Control-Allow-Origin: *
 Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
 Access-Control-Allow-Headers: Content-Type, Authorization, x-api-key, anthropic-version, x-goog-api-key
 Access-Control-Max-Age: 86400`
-
+```
 OPTIONSプリフライトには上記CORSヘッダー付きで `204 No Content` を返してください。
 
 ### ストリーミング（SSE）中継
@@ -65,13 +66,15 @@ Claude/OpenAIのストリーミング応答は `text/event-stream` です。
 
 ## nginx設定例（参考）
 **※以下の情報はClaudeによる提案ですが未検証です。**
-
-`location /proxy/ {
+```
+location /proxy/ {
     # /proxy/ 以降を取り出して宛先URLにする処理はLuaやJS moduleが必要
     # シンプルにホスト別にlocationを分けるほうが楽
 }
+```
 
 # ホスト別に分けるパターン
+```
 location /claude/ {
     proxy_pass https://api.anthropic.com/;
     proxy_buffering off;
@@ -80,7 +83,8 @@ location /claude/ {
     add_header Access-Control-Allow-Origin *;
     add_header Access-Control-Allow-Headers "Content-Type, Authorization, x-api-key, anthropic-version";
     if ($request_method = OPTIONS) { return 204; }
-}`
+}
+```
 
 ※ ホスト別に分割する場合は、Unity側の `LLMClient.GetCorsProxyUrl()` または各Provider実装に手を加える必要があります。Cyan Nookの `/proxy/<encoded-url>` 仕様をそのまま使うほうが改修不要で楽です。
 
