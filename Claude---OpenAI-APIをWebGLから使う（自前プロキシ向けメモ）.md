@@ -64,6 +64,7 @@ Claude/OpenAIのストリーミング応答は `text/event-stream` です。
 自作時のリファレンスとしてご利用ください。
 
 ## nginx設定例（参考）
+**※以下の情報はClaudeによる提案ですが未検証です。**
 
 `location /proxy/ {
     # /proxy/ 以降を取り出して宛先URLにする処理はLuaやJS moduleが必要
